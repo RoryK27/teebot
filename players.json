@@ -4,28 +4,13 @@
   "bookings": [
     {
       "day": "Saturday",
-      "date": "2026-11-28",
+      "date": "2026-12-05",
       "time": "08:50",
       "account": "rory",
       "players": [
         "Kirwan, Rory",
         "Kirwan, Barry",
-        "Kelly, Edward",
-        "Lynch, Niall"
-      ],
-      "fallback_window": 10,
-      "fallback_interval": 10
-    },
-    {
-      "day": "Sunday",
-      "date": "2026-11-29",
-      "time": "09:00",
-      "account": "rory",
-      "players": [
-        "Kirwan, Rory",
-        "Kirwan, Barry",
-        "Kelly, Edward",
-        "Lynch, Niall"
+        "Carrick, Paul"
       ],
       "fallback_window": 10,
       "fallback_interval": 10
