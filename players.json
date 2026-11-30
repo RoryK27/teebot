@@ -14,6 +14,19 @@
       ],
       "fallback_window": 10,
       "fallback_interval": 10
+    },
+    {
+      "day": "Sunday",
+      "date": "2026-12-06",
+      "time": "09:00",
+      "account": "rory",
+      "players": [
+        "Kirwan, Rory",
+        "Kirwan, Barry",
+        "Kirwan, Mary"
+      ],
+      "fallback_window": 20,
+      "fallback_interval": 10
     }
   ]
 }
