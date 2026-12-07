@@ -3,29 +3,17 @@
   "release_time": null,
   "bookings": [
     {
-      "day": "Saturday",
-      "date": "2026-12-05",
-      "time": "08:50",
-      "account": "rory",
-      "players": [
-        "Kirwan, Rory",
-        "Kirwan, Barry",
-        "Carrick, Paul"
-      ],
-      "fallback_window": 10,
-      "fallback_interval": 10
-    },
-    {
       "day": "Sunday",
-      "date": "2026-12-06",
+      "date": "2026-12-13",
       "time": "09:00",
       "account": "rory",
       "players": [
         "Kirwan, Rory",
         "Kirwan, Barry",
-        "Kirwan, Mary"
+        "Kelly, Edward",
+        "Hennelly, Ronan"
       ],
-      "fallback_window": 20,
+      "fallback_window": 10,
       "fallback_interval": 10
     }
   ]
